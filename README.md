@@ -2,7 +2,7 @@
 
 **Status: curation in progress.** This GitHub project documents the planned release of a carefully selected **300-challenge** subset of [SWITCH](https://huggingface.co/datasets/BAAI-Agents/SWITCH). The 300 examples have **not** been selected or uploaded yet. This README describes the planned release, not a completed dataset.
 
-[SWITCH-Diamond dataset](https://huggingface.co/datasets/BAAI-Agents/SWITCH-Diamond) · [Original SWITCH dataset](https://huggingface.co/datasets/BAAI-Agents/SWITCH) · [arXiv paper](https://arxiv.org/abs/2511.17649) · [Findings of EMNLP 2026 paper (PDF)](https://aclanthology.org/2026.findings-emnlp.1127.pdf)
+[SWITCH-Diamond dataset](https://huggingface.co/datasets/BAAI-Agents/SWITCH-Diamond) · [Original SWITCH dataset](https://huggingface.co/datasets/BAAI-Agents/SWITCH) · [ICLR LLA Workshop](https://arxiv.org/abs/2511.17649) · [Findings of EMNLP 2026 paper (PDF)](https://aclanthology.org/2026.findings-emnlp.1127.pdf)
 
 ## Dataset summary
 
